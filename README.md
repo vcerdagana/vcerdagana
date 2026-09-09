@@ -1,16 +1,43 @@
-## Hi there 👋
+# 👩‍⚕️ Hola, soy [Valentina Paz Cerda Gana]
 
-<!--
-**vcerdagana/vcerdagana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🏥 Sobre Mí
 
-Here are some ideas to get you started:
+Soy **enfermera de profesión y científica de datos en formación**. Mi misión es combinar mi experiencia clínica con el manejo y análisis de datos para mejorar la atención en salud.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📍 Ubicación
+
+📍 [Concepción, Chile]
+
+## 🎓 Formación
+
+- **Ciencia de Datos** - [SENCE/Talento Digital] (Egresada)
+- **Enfermería Universitaria** - [Univsersidad Santo Tomás] (Egresada)
+
+## 🛠️ Habilidades
+
+| Área | Tecnologías |
+|------|-------------|
+| **Análisis de Datos** | Python, Pandas, NumPy, SQL |
+| **Machine Learning** | Scikit-learn, TensorFlow, Keras |
+| **Visualización** | Matplotlib, Seaborn, Power BI |
+| **Control de Versiones** | Git, GitHub |
+| **Conocimiento Clínico** | Cuidado de pacientes, Historias clínicas |
+
+## 🚀 ¿Por qué contactarme?
+
+- ✅ **Experiencia clínica real:** Conozco el sistema de salud.
+- ✅ **Visión única:** Puedo conectar el mundo clínico con el tecnológico.
+- ✅ **Alta capacidad de aprendizaje:** Estoy en plena transición y motivada al máximo.
+- ✅ **Trabajo en equipo:** Habilidad desarrollada en entornos multidisciplinarios.
+
+## 📫 Medios de Contacto
+
+📧 **Email:** [vcerdagana@gmail.com]
+
+💼 **LinkedIn:** [https://www.linkedin.com/in/valentina-paz-cerda-gana-73a887364/])
+
+🐙 **GitHub:** [https://github.com/vcerdagana])
+
+---
+
+⭐ *"La intersección entre la salud y los datos es donde puedo marcar la diferencia."*
