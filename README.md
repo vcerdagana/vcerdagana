@@ -1,43 +1,27 @@
-# 👩‍⚕️ Hola, soy [Valentina Paz Cerda Gana]
+# Hola, soy Valentina Cerda 👋
 
-## 🏥 Sobre Mí
+Soy enfermera clínica, titulada con Distinción Máxima, y tengo especialidad en Ciencia de Datos. Trabajé como enfermera en la Unidad de Medicina del Hospital de Peñaflor (septiembre 2025 a marzo 2026), donde también hice mi internado. Conozco cómo se generan los registros clínicos y qué preguntas importan en la atención, y sé analizarlos con Python.
 
-Soy **enfermera de profesión y científica de datos en formación**. Mi misión es combinar mi experiencia clínica con el manejo y análisis de datos para mejorar la atención en salud.
+Busco trabajo **remoto** como **analista de datos junior**, idealmente en salud.
 
-## 📍 Ubicación
+📍 Chile · disponible para trabajo remoto y cambio de ciudad · 💼 [LinkedIn](https://www.linkedin.com/in/valentina-paz-cerda-gana-73a887364/) · 📧 vcerdagana@gmail.com
 
-📍 [Concepción, Chile]
+## Investigación en salud
 
-## 🎓 Formación
+**Sarcopenia en personas mayores de un CESFAM de la Región Metropolitana (2023)**, Universidad Santo Tomás, coautora. Estudio descriptivo transversal con 47 personas mayores del Programa de Salud Cardiovascular, aprobado por un comité ético-científico. Aplicamos el algoritmo EWGSOP2 y estadística descriptiva: el 46,8% presentó algún nivel de sarcopenia, y el cuestionario SARC-F subestimó los casos confirmados y severos.
 
-- **Ciencia de Datos** - [SENCE/Talento Digital] (Egresada)
-- **Enfermería Universitaria** - [Univsersidad Santo Tomás] (Egresada)
+## Proyectos de datos
 
-## 🛠️ Habilidades
+- **[Reconocimiento de dígitos con una CNN](https://github.com/vcerdagana/cnn-clasificacion-digitos)**: proyecto final de la especialidad. Red convolucional en Keras con 99,44% de accuracy en prueba, frente a 98,61% del modelo base, tras aplicar Dropout y Early Stopping.
+- **[Predicción de finalización de cursos](https://github.com/vcerdagana/prediccion-finalizacion-cursos)**: clasificación y regresión con scikit-learn para anticipar el abandono de estudiantes, con pipelines, validación cruzada y GridSearchCV.
+- **[Análisis de ventas de videojuegos](https://github.com/vcerdagana/analisis-ventas-videojuegos)**: análisis exploratorio, visualización y regresión lineal con statsmodels.
+- **[Clasificación de sentimientos](https://github.com/vcerdagana/clasificacion-sentimientos-deep-learning)**: red neuronal para texto, con un análisis de por qué su exactitud de 100% no es confiable.
 
-| Área | Tecnologías |
-|------|-------------|
-| **Análisis de Datos** | Python, Pandas, NumPy, SQL |
-| **Machine Learning** | Scikit-learn, TensorFlow, Keras |
-| **Visualización** | Matplotlib, Seaborn, Power BI |
-| **Control de Versiones** | Git, GitHub |
-| **Conocimiento Clínico** | Cuidado de pacientes, Historias clínicas |
+## Herramientas
 
-## 🚀 ¿Por qué contactarme?
+Python · pandas · NumPy · scikit-learn · TensorFlow/Keras · SciPy · statsmodels · matplotlib · seaborn · Jupyter Notebook · Git/GitHub
 
-- ✅ **Experiencia clínica real:** Conozco el sistema de salud.
-- ✅ **Visión única:** Puedo conectar el mundo clínico con el tecnológico.
-- ✅ **Alta capacidad de aprendizaje:** Estoy en plena transición y motivada al máximo.
-- ✅ **Trabajo en equipo:** Habilidad desarrollada en entornos multidisciplinarios.
+## Formación
 
-## 📫 Medios de Contacto
-
-📧 **Email:** [vcerdagana@gmail.com]
-
-💼 **LinkedIn:** [https://www.linkedin.com/in/valentina-paz-cerda-gana-73a887364/])
-
-🐙 **GitHub:** [https://github.com/vcerdagana])
-
----
-
-⭐ *"La intersección entre la salud y los datos es donde puedo marcar la diferencia."*
+- Especialidad en Ciencia de Datos, Talento Digital para Chile (noviembre 2026): 11 módulos, proyecto final y examen de certificación aprobados.
+- Enfermería, Universidad Santo Tomás, sede Santiago (enero 2025), aprobada con Distinción Máxima.
