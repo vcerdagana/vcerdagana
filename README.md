@@ -25,3 +25,5 @@ Python · pandas · NumPy · scikit-learn · TensorFlow/Keras · SciPy · statsm
 
 - Especialidad en Ciencia de Datos, Talento Digital para Chile (noviembre 2026): 11 módulos, proyecto final y examen de certificación aprobados.
 - Enfermería, Universidad Santo Tomás, sede Santiago (enero 2025), aprobada con Distinción Máxima.
+
+[![Insignia: Ciencia de Datos, Talento Digital para Chile](https://img.shields.io/badge/Insignia-Ciencia_de_Datos_%C2%B7_Talento_Digital_para_Chile-2E7D32)](https://www.acreditta.com/credential/6c2993ac-279a-4571-989a-03664c5c9801)
