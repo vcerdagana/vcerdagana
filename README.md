@@ -39,7 +39,7 @@ También: [inferencia estadística](https://github.com/vcerdagana/inferencia-est
 
 **Datos:** Python · pandas · NumPy · scikit-learn · TensorFlow/Keras · SciPy · statsmodels · matplotlib · seaborn · Jupyter Notebook · Git/GitHub
 
-**Clínicas:** ficha clínica electrónica (IMED y TrakCare) · categorización CUDYR · Índice de Barthel · SARC-F · algoritmo EWGSOP2 · electrocardiograma (ECG) · seguridad del paciente
+**Clínicas:** ficha clínica electrónica (IMED y TrakCare) · categorización CUDYR · Índice de Barthel · SARC-F · algoritmo EWGSOP2 · toma e interpretación de electrocardiograma (ECG) · seguridad del paciente
 
 ## Formación
 
